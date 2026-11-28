@@ -1,0 +1,2 @@
+import{t as e}from"./index-C_7UmOdQ.js";var t=/[;"\r\n]/,n=/^[=+\-@\t\r]/;function r(e){let r=n.test(e)?`'${e}`:e;return t.test(r)&&(r=`"${r.replace(/"/g,`""`)}"`),r}function i(t){return`num`in t?e(t.num,t.dp):r(t.text)}function a(e){let t=[r(e.title),...e.meta.map(r),``];for(let n of e.sections){t.push(r(n.title)),t.push(n.columns.map(r).join(`;`));for(let e of n.rows)t.push(e.map(i).join(`;`));t.push(``)}return`﻿`+t.join(`\r
+`)}export{a as toCsv};
